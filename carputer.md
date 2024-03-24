@@ -4,3 +4,4 @@
 
 ## The Base to start with
 * [4G and GPS HAT For Raspberry Pi](https://core-electronics.com.au/guides/raspberry-pi-4g-gps-hat/)
+* [2017 - M3 Pi: Raspberry Pi OBD-II Touchscreen Car Computer](https://digitalcommons.calpoly.edu/cgi/viewcontent.cgi?referer=&httpsredir=1&article=1232&context=cpesp)
